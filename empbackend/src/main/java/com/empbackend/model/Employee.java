@@ -1,5 +1,6 @@
 package com.empbackend.model;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -21,6 +22,13 @@ public class Employee {
     private Long id;
 
     private String name;
+    
+    // ADD THESE TWO LINES:
+    @Column(unique = true) 
+    private String email;
+    
+    private String password;
+
     private int age;
     private String role;
     private double salary;
